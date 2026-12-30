@@ -5,7 +5,7 @@ Engine files for the tools on UnicodeBijoy.com. The browser downloads them once 
 
 | ফোল্ডার | কোন টুল |
 |---|---|
-| `passport-photo/` | পাসপোর্ট সাইজ ছবি ও ব্যাকগ্রাউন্ড বদল |
+| `passport-photo/` | ছবির ব্যাকগ্রাউন্ড রিমুভার (Image Background Remover) |
 
 - `engine.json`: চলতি সংস্করণ আর প্রতিটা ফাইলের মাপ ও SHA-256
 - `1/`, `2/` …: সংস্করণের ফোল্ডার। প্রকাশের পর এর ভেতরের ফাইল বদলানো বা মোছা যাবে না, পুরোনো অ্যাপ এগুলোই চায়
