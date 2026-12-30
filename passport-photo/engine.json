@@ -1,0 +1,31 @@
+{
+ "ver": 1,
+ "api": 1,
+ "date": "2026-12-30",
+ "files": {
+  "wasm": {
+   "name": "runtime.bin",
+   "bytes": 2873487,
+   "size": 10551547,
+   "sha": "6783fcd6647ce1b426a527c31412a9c40894552faa609e9c931b3239a3438071",
+   "file_sha": "cf7a06db59aa35ded5a7f1efeff20e2a75fef31ccd33674f981a2abe2072701e",
+   "gz": 1
+  },
+  "det": {
+   "name": "face.bin",
+   "bytes": 232589,
+   "size": 232589,
+   "sha": "8f2383e4dd3cfbb4553ea8718107fc0423210dc964f9f4280604804ed2552fa4",
+   "file_sha": "8f2383e4dd3cfbb4553ea8718107fc0423210dc964f9f4280604804ed2552fa4",
+   "gz": 0
+  },
+  "seg": {
+   "name": "person.bin",
+   "bytes": 12984781,
+   "size": 12984781,
+   "sha": "25f165da9bfd30830a575f1f0490f1acd995975cb349bc02f3d79332e1fe5cf6",
+   "file_sha": "25f165da9bfd30830a575f1f0490f1acd995975cb349bc02f3d79332e1fe5cf6",
+   "gz": 0
+  }
+ }
+}
